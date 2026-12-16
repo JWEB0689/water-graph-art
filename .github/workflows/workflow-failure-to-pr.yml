@@ -9,6 +9,7 @@ on:
   workflow_run:
     workflows:
       - "PR-Agent + Sign-off"
+      - "CI"
     types: [completed]
 
 permissions:
